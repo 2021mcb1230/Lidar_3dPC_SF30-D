@@ -16,7 +16,7 @@ B.Tech Capstone / BTP repository for a low-cost 3D scanning and obstacle-mapping
 ├── README.md
 ├── .gitignore
 ├── src/
-│   ├── acquisition/
+│   ├── Code/
 │   │   ├── lwnx_logger.py          # Renamed from Code/alphat.py
 │   │   └── lwnx_logger_short.py    # Renamed from Code/Beta.py
 │   └── pointcloud/
