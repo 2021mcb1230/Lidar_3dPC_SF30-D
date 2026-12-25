@@ -2,7 +2,7 @@
 Using SF30-D to genrate 3D-PC(Point Cloud),
 # Autonomous Drone Landing System — 1D LiDAR Point Cloud Scanner
 
-B.Tech Capstone / BTP repository for a low-cost 3D scanning and obstacle-mapping pipeline using a **LightWare SF30/D 1D LiDAR**, mechanical mirror scanning, CAD/Blender assemblies, and Python acquisition/visualization scripts.
+Project for a low-cost 3D scanning and obstacle-mapping pipeline using a **LightWare SF30/D 1D LiDAR**, mechanical mirror scanning, CAD/Blender assemblies, and Python acquisition/visualization scripts. kindly Download Apps, Like Blender, and Lightware Studio for using with SF30/D, range of this is upto 250meter
 
 **Author:** Aman Harcharan Singh (`2021MCB1230`)  
 **Department:** Mathematics and Computing, IIT Ropar  
